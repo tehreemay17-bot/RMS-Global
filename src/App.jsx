@@ -40,6 +40,9 @@ function App() {
       <WhatsAppButton ready={ready} />
       <main>
         <Hero ready={ready} />
+        <Suspense fallback={fallback('brands')}>
+          <Brands />
+        </Suspense>
         <Suspense fallback={fallback('portfolio')}>
           <Events />
         </Suspense>
@@ -50,9 +53,6 @@ function App() {
         </Suspense>
         <Suspense fallback={fallback('artists')}>
           <Artists />
-        </Suspense>
-        <Suspense fallback={fallback('brands')}>
-          <Brands />
         </Suspense>
         <Suspense fallback={fallback('book')}>
           <Booking />

@@ -170,7 +170,7 @@ export default function Events() {
       <div className="container">
         <div className="section-head events-head">
           <Reveal as="p" className="eyebrow" y={16}>
-            01 — Our portfolio
+            02 — Our portfolio
           </Reveal>
           <h2 className="section-title display">
             <SplitText

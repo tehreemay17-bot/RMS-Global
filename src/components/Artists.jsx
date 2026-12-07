@@ -229,7 +229,7 @@ export default function Artists() {
       <div className="container">
         <div className="section-head artists-head">
           <Reveal as="p" className="eyebrow" y={16}>
-            05 — Artists we&rsquo;ve worked with
+            06 — Artists we&rsquo;ve worked with
           </Reveal>
           <h2 className="section-title display">
             <SplitText

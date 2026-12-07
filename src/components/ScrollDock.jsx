@@ -7,12 +7,12 @@ import './ScrollDock.css'
 
 const STOPS = [
   { id: 'hero', label: 'Intro' },
+  { id: 'brands', label: 'Brands' },
   { id: 'portfolio', label: 'Portfolio' },
   { id: 'services', label: 'Services' },
   { id: 'about', label: 'About' },
   { id: 'work', label: 'Where we work' },
   { id: 'artists', label: 'Artists' },
-  { id: 'brands', label: 'Brands' },
   { id: 'book', label: 'Book a meeting' },
   { id: 'contact', label: 'Contact' },
 ]

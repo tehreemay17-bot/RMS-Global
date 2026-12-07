@@ -52,3 +52,7 @@ Measured first: a Lighthouse mobile test of the live site scored 52/100 (first c
 - Photos and videos are cached for 30 days (`vercel.json`). When replacing a media file, give the new one a new filename.
 - Original large videos and raw photos are not in git (`source-media/` is ignored) and were lost with the emptied folder; the compressed web versions in `public/` are what the site uses.
 - The stage group photo with raised fists (malkoo-01) was removed from the site on request (2026-11-07) and its file deleted.
+
+### 5. Brands moved to second, Malkoo photos trimmed (2026-12-07)
+- Brands ("Trusted by names you know.") is now the second section, right after the hero. Page order: Hero, Brands (01), Portfolio (02), Services (03), About (04), Where we work (05), Artists (06), Book (07), Contact (08). Nav, scroll dock, hero scroll hint and section numbers were updated. Services and About still sit together.
+- Malkoo launch gallery cut from 19 to 5 photos (malkoo-03, 04, 09, 11, 14); the rest were removed from the site and from public/media/malkoo/ (also from Our Recent Projects and the Lahore map pin).

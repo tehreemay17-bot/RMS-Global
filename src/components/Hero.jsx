@@ -199,7 +199,7 @@ export default function Hero({ ready }) {
         transition={{ duration: 0.8, delay: 0.9 }}
       >
         <div className="hero-foot-row container">
-          <a href="#services" className="hero-scroll label">
+          <a href="#brands" className="hero-scroll label">
             <span className="hero-scroll-line" />
             Scroll
           </a>

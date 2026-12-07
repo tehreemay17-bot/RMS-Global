@@ -10,12 +10,12 @@ export const BRAND = {
 
 // id must match the id of the section it scrolls to
 export const NAV_LINKS = [
+  { id: 'brands', label: 'Brands' },
   { id: 'portfolio', label: 'Portfolio' },
   { id: 'services', label: 'Services' },
   { id: 'about', label: 'About' },
   { id: 'work', label: 'Where We Work' },
   { id: 'artists', label: 'Artists' },
-  { id: 'brands', label: 'Brands' },
 ]
 
 export const NAV_CTA = { id: 'book', label: 'Book a meeting' }

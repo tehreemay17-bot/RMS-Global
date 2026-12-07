@@ -126,7 +126,7 @@ export default function Brands() {
 
       <div className="container section-head brands-head">
         <Reveal as="p" className="eyebrow" y={16}>
-          06 — Brands we&rsquo;ve worked with
+          01 — Brands we&rsquo;ve worked with
         </Reveal>
         <h2 className="section-title display">
           <SplitText parts={['Trusted by ', { t: 'names you know.', className: 'serif brands-accent' }]} by="word" stagger={0.07} />
