@@ -123,6 +123,8 @@ html {
   scroll-behavior: smooth;
   background: var(--bg);
   -webkit-text-size-adjust: 100%;
+  /* safety net: nothing may ever widen the page sideways on phones */
+  overflow-x: clip;
 }
 
 body {
