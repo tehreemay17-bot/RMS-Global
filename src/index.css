@@ -411,6 +411,13 @@ svg {
   animation: grain-shift 0.9s steps(1) infinite;
 }
 
+/* Phones: a full-screen blended noise layer on top of everything costs a lot of GPU for a barely visible effect. */
+@media (pointer: coarse) {
+  .grain {
+    display: none;
+  }
+}
+
 @keyframes grain-shift {
   0% { transform: translate(0, 0); }
   12% { transform: translate(-4%, 3%); }

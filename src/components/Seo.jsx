@@ -17,7 +17,7 @@ export default function Seo() {
       description:
         'A full-service media, creative and experiential agency: social, PR, creative, production, brand activations, events and concerts.',
       url: `${SITE_URL}/`,
-      logo: `${SITE_URL}/logo.png`,
+      logo: `${SITE_URL}/icon-512.png`,
       image: `${SITE_URL}/og-image.jpg`,
       telephone: CONTACT.phone,
       email: CONTACT.email,

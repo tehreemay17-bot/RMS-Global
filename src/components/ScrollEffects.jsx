@@ -10,12 +10,15 @@ export default function ScrollEffects() {
   const smooth = useSpring(velocity, { stiffness: 250, damping: 40, mass: 0.6 })
 
   useEffect(() => {
-    if (reduce) return undefined
+    // Touch devices: skip the heading lean. Updating a root CSS variable every frame forces the browser to
+    // recalculate styles for the whole page while scrolling, which is what makes phone scrolling feel stuttery.
+    if (reduce || window.matchMedia('(pointer: coarse)').matches) return undefined
     const root = document.documentElement
     let last = ''
     const off = smooth.on('change', (v) => {
       const skew = Math.max(-5, Math.min(5, -v / 480))
-      const next = `${skew.toFixed(2)}deg`
+      // rounded to 0.2deg steps: far fewer page-wide style updates, visually identical
+      const next = `${(Math.round(skew * 5) / 5).toFixed(1)}deg`
       // skip the (very frequent) ticks that round to the same value already on screen —
       // this is set on the root element and read by every big heading, so a redundant
       // write there isn't free.

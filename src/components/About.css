@@ -117,7 +117,6 @@
   inset: 8%;
   border-radius: 50%;
   background: radial-gradient(circle, rgb(var(--plum-rgb) / 0.75), rgb(var(--accent-rgb) / 0.15) 50%, transparent 72%);
-  filter: blur(34px);
   animation: breathe 6s ease-in-out infinite;
 }
 

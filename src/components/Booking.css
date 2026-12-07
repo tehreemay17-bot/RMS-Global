@@ -13,7 +13,7 @@
 .book-orb {
   position: absolute;
   border-radius: 50%;
-  filter: blur(90px);
+  /* no blur filter: the radial gradient is already soft, and a 90px blur on a parallax-moving layer re-rasterises every scroll frame */
   pointer-events: none;
   z-index: 0;
 }

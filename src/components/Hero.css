@@ -58,7 +58,6 @@
   width: 60vmax;
   height: 60vmax;
   border-radius: 50%;
-  filter: blur(80px);
   opacity: 0.55;
   background: radial-gradient(circle, var(--plum), transparent 65%);
   animation: blob 18s ease-in-out infinite alternate;
