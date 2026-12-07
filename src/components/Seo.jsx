@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 import { BRAND, CONTACT } from '../config'
 
-const SITE_URL = 'https://rameenmediasolutions.com'
+const SITE_URL = 'https://www.rameenmediasolutions.com'
 
 // Injects LocalBusiness structured data (JSON-LD) sourced from config.js, so it can never drift
 // out of sync with the contact details shown elsewhere on the site. Search engines execute JS
