@@ -24,6 +24,7 @@ export default function Seo() {
       foundingDate: String(BRAND.est),
       address: {
         '@type': 'PostalAddress',
+        streetAddress: '25-A, New Islamia Park, Suleman Street',
         addressLocality: 'Lahore',
         addressCountry: 'PK',
       },

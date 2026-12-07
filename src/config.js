@@ -24,7 +24,7 @@ export const CONTACT = {
   email: 'canvas.rms@gmail.com',
   phone: '+92 349 4962950',
   whatsapp: '+92 349 4962950', // set a different number here if WhatsApp shouldn't use the phone number above
-  address: 'Lahore, Pakistan', // PLACEHOLDER: add your full office address
+  address: '25-A, New Islamia Park, Suleman Street, Lahore, Pakistan',
   hours: 'Mon – Sat · 10:00 AM – 7:00 PM PKT', // PLACEHOLDER
   socials: [
     { label: 'Instagram', href: 'https://www.instagram.com/rameenmediasolutions' },
